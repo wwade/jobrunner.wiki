@@ -1,1 +1,1 @@
-Links
+[Configuration Info](Configuration Info)
