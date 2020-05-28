@@ -1,0 +1,1 @@
+Please feel free to add your workflow ideas [here](https://github.com/wwade/jobrunner/wiki/Configuration-Info)
