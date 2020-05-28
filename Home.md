@@ -1,1 +1,1 @@
-Please feel free to add your workflow ideas [here](https://github.com/wwade/jobrunner/wiki/Configuration-Info)
+Please feel free to add your workflow ideas [here](https://github.com/wwade/jobrunner/wiki/Workflow-Examples---Ideas), and check out the side bar for the rest.
