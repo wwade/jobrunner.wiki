@@ -1,1 +1,1 @@
-[Configuration Info](Configuration Info)
+[Configuration Info](https://github.com/wwade/jobrunner/wiki/Configuration-Info)
